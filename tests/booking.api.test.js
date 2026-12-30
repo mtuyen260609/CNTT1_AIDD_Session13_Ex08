@@ -585,4 +585,70 @@ describe('Booking API', () => {
       assert.equal(after.endTime, target.endTime);
     }
   });
+
+  it('rejects weekly recurring booking with partialConflict when a subsequent week overlaps an existing single booking, and supports skipConflicts', async () => {
+    const singleRes = await api('/api/bookings', {
+      method: 'POST',
+      body: JSON.stringify({
+        roomId: 1,
+        owner: 'Minh',
+        title: 'Lịch lẻ ngày 29/03',
+        date: '2027-03-29',
+        startTime: '09:00',
+        endTime: '10:00',
+      }),
+    });
+    assert.equal(singleRes.status, 201);
+
+    const recurringConflictRes = await api('/api/bookings', {
+      method: 'POST',
+      body: JSON.stringify({
+        roomId: 1,
+        owner: 'Hà',
+        title: 'Họp lặp thứ Hai',
+        date: '2027-03-22',
+        startTime: '09:00',
+        endTime: '10:00',
+        repeatWeekly: true,
+        weeks: 3,
+      }),
+    });
+    assert.equal(recurringConflictRes.status, 409);
+    assert.equal(recurringConflictRes.body.partialConflict, true);
+    assert.deepEqual(recurringConflictRes.body.conflictDates, ['2027-03-29']);
+    assert.deepEqual(recurringConflictRes.body.availableDates, ['2027-03-22', '2027-04-05']);
+
+    // Ensure no bookings were inserted for Hà on conflict
+    const haBeforeSkip = (await api('/api/bookings?owner=Hà')).body.filter(
+      (b) => b.title === 'Họp lặp thứ Hai',
+    );
+    assert.equal(haBeforeSkip.length, 0);
+
+    // Retrying with skipConflicts: true should book only the available weeks
+    const skipRes = await api('/api/bookings', {
+      method: 'POST',
+      body: JSON.stringify({
+        roomId: 1,
+        owner: 'Hà',
+        title: 'Họp lặp thứ Hai',
+        date: '2027-03-22',
+        startTime: '09:00',
+        endTime: '10:00',
+        repeatWeekly: true,
+        weeks: 3,
+        skipConflicts: true,
+      }),
+    });
+    assert.equal(skipRes.status, 201);
+    assert.equal(skipRes.body.createdCount, 2);
+    assert.deepEqual(skipRes.body.dates, ['2027-03-22', '2027-04-05']);
+
+    const haAfterSkip = (await api('/api/bookings?owner=Hà')).body.filter(
+      (b) => b.seriesId === skipRes.body.seriesId,
+    );
+    assert.deepEqual(
+      haAfterSkip.map((b) => b.date),
+      ['2027-03-22', '2027-04-05'],
+    );
+  });
 });
