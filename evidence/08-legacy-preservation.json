@@ -1,0 +1,94 @@
+{
+  "recordedAt": "2026-12-30T13:37:27.445Z",
+  "database": "C:\\Users\\Admin\\AppData\\Local\\Temp\\s13-ex08-rHjZIC\\03-before-single-first.db",
+  "beforeHash": "ca7136a86e8d50c6e9e9c5c9bfcb1fa812ee604c7f4e33790ce9fe30a8b38e8c",
+  "afterHash": "ca7136a86e8d50c6e9e9c5c9bfcb1fa812ee604c7f4e33790ce9fe30a8b38e8c",
+  "rowsUnchanged": true,
+  "bookings": [
+    {
+      "id": 1,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Họp nhóm tuần",
+      "date": "2027-03-15",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "status": "booked",
+      "seriesId": null
+    },
+    {
+      "id": 3,
+      "roomId": 2,
+      "roomName": "Phòng Trúc",
+      "owner": "Hà",
+      "title": "Phỏng vấn",
+      "date": "2027-03-15",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "status": "booked",
+      "seriesId": null
+    },
+    {
+      "id": 2,
+      "roomId": 3,
+      "roomName": "Phòng Mai",
+      "owner": "Nam",
+      "title": "Demo cho khách",
+      "date": "2027-03-16",
+      "startTime": "14:00",
+      "endTime": "15:30",
+      "status": "booked",
+      "seriesId": null
+    },
+    {
+      "id": 5,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Hà - Họp lặp thứ Hai",
+      "date": "2027-03-22",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "status": "booked",
+      "seriesId": "21ebbaa0-aab8-4db6-a03a-db3fb43f92db"
+    },
+    {
+      "id": 4,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Minh - Lịch lẻ 29/03",
+      "date": "2027-03-29",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "status": "booked",
+      "seriesId": null
+    },
+    {
+      "id": 6,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Hà - Họp lặp thứ Hai",
+      "date": "2027-03-29",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "status": "booked",
+      "seriesId": "21ebbaa0-aab8-4db6-a03a-db3fb43f92db"
+    },
+    {
+      "id": 7,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Hà - Họp lặp thứ Hai",
+      "date": "2027-04-05",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "status": "booked",
+      "seriesId": "21ebbaa0-aab8-4db6-a03a-db3fb43f92db"
+    }
+  ],
+  "conclusion": "Deploying the corrected server preserves all bookings, including the pre-existing overlapping pair; a manual agreed resolution is still required."
+}

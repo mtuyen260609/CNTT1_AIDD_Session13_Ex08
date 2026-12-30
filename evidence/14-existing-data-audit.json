@@ -1,0 +1,88 @@
+{
+  "recordedAt": "2026-12-30T20:35:04.172582+07:00",
+  "source": "D:\\Downloads\\homework-session-13-bank\\ex08\\app\\server\\data.db",
+  "sourceOpenedReadOnly": true,
+  "snapshot": "C:\\Users\\Admin\\AppData\\Local\\Temp\\s13-ex08-rHjZIC\\existing-data-snapshot.db",
+  "sourceHashBefore": "af1e6a9271b610a41f3ae60da8d746fb3607904c39434005d1ea72ac30183883",
+  "sourceHashAfter": "af1e6a9271b610a41f3ae60da8d746fb3607904c39434005d1ea72ac30183883",
+  "sourceUnchanged": true,
+  "bookings": [
+    {
+      "id": 1,
+      "room_id": 1,
+      "owner": "Nam",
+      "title": "Họp nhóm tuần",
+      "date": "2027-03-15",
+      "start_time": "09:00",
+      "end_time": "10:00",
+      "status": "booked",
+      "series_id": null
+    },
+    {
+      "id": 2,
+      "room_id": 3,
+      "owner": "Nam",
+      "title": "Demo cho khách",
+      "date": "2027-03-16",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "status": "booked",
+      "series_id": null
+    },
+    {
+      "id": 3,
+      "room_id": 2,
+      "owner": "Hà",
+      "title": "Phỏng vấn",
+      "date": "2027-03-15",
+      "start_time": "13:30",
+      "end_time": "14:30",
+      "status": "booked",
+      "series_id": null
+    },
+    {
+      "id": 4,
+      "room_id": 1,
+      "owner": "Minh",
+      "title": "Họp nhóm anh Minh",
+      "date": "2027-03-29",
+      "start_time": "09:00",
+      "end_time": "10:00",
+      "status": "booked",
+      "series_id": null
+    },
+    {
+      "id": 5,
+      "room_id": 1,
+      "owner": "Hà",
+      "title": "Họp lặp chị Hà",
+      "date": "2027-03-22",
+      "start_time": "09:00",
+      "end_time": "10:00",
+      "status": "booked",
+      "series_id": "1ef5c879-7000-4134-83f8-82d74b1c28d8"
+    },
+    {
+      "id": 6,
+      "room_id": 1,
+      "owner": "Hà",
+      "title": "Họp lặp chị Hà",
+      "date": "2027-03-29",
+      "start_time": "09:00",
+      "end_time": "10:00",
+      "status": "booked",
+      "series_id": "1ef5c879-7000-4134-83f8-82d74b1c28d8"
+    },
+    {
+      "id": 7,
+      "room_id": 1,
+      "owner": "Hà",
+      "title": "Họp lặp chị Hà",
+      "date": "2027-04-05",
+      "start_time": "09:00",
+      "end_time": "10:00",
+      "status": "booked",
+      "series_id": "1ef5c879-7000-4134-83f8-82d74b1c28d8"
+    }
+  ]
+}

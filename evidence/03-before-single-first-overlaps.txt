@@ -1,0 +1,16 @@
+Recorded: 2026-12-30T13:32:59.395Z
+Working directory: C:\Users\Admin\AppData\Local\Temp\s13-ex08-rHjZIC\before
+$ C:\Program Files\nodejs\node.exe scripts/find-overlaps.js
+┌─────────┬─────────┬──────────┬────────┬──────────────┬───────────────┬───────────────┐
+│ (index) │ firstId │ secondId │ roomId │ date         │ firstSlot     │ secondSlot    │
+├─────────┼─────────┼──────────┼────────┼──────────────┼───────────────┼───────────────┤
+│ 0       │ 4       │ 6        │ 1      │ '2027-03-29' │ '09:00-10:00' │ '09:00-10:00' │
+└─────────┴─────────┴──────────┴────────┴──────────────┴───────────────┴───────────────┘
+1 overlapping pair(s)
+
+[stderr]
+(node:24700) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Exit code: 0
+

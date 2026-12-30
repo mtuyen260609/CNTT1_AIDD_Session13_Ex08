@@ -1,0 +1,207 @@
+{
+  "recordedAt": "2026-12-30T13:37:32.960Z",
+  "application": "D:\\Downloads\\homework-session-13-bank\\ex08\\app",
+  "database": "C:\\Users\\Admin\\AppData\\Local\\Temp\\s13-ex08-rHjZIC\\10-after-recurring-first.db",
+  "steps": [
+    "recurring first: 22/03/2027, 3 weeks, 09:00-10:00",
+    "single second: 29/03/2027, 09:00-10:00"
+  ],
+  "room": "Phòng Sen (id=1)",
+  "identityNote": "The original web form has no owner input and submits owner=Nam. Titles label the Minh/Ha scenarios. The independent API regression test uses the exact owners Minh and Hà.",
+  "requests": [
+    {
+      "method": "POST",
+      "url": "http://127.0.0.1:61606/api/bookings",
+      "request": {
+        "roomId": "1",
+        "owner": "Nam",
+        "title": "Hà - Họp lặp thứ Hai",
+        "date": "2027-03-22",
+        "startTime": "09:00",
+        "endTime": "10:00",
+        "repeatWeekly": true,
+        "weeks": 3,
+        "skipConflicts": false
+      },
+      "status": 201,
+      "response": {
+        "ok": true,
+        "createdCount": 3,
+        "seriesId": "a0d0e357-17d9-43c4-b69e-fcc74385a85d",
+        "dates": [
+          "2027-03-22",
+          "2027-03-29",
+          "2027-04-05"
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "url": "http://127.0.0.1:61606/api/bookings",
+      "request": {
+        "roomId": "1",
+        "owner": "Nam",
+        "title": "Minh - Lịch lẻ 29/03",
+        "date": "2027-03-29",
+        "startTime": "09:00",
+        "endTime": "10:00"
+      },
+      "status": 409,
+      "response": {
+        "error": "Phòng đã có người đặt trong giờ này"
+      }
+    }
+  ],
+  "dialogAfterSecondStep": null,
+  "beforeConfirmation": [
+    {
+      "id": 1,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Họp nhóm tuần",
+      "date": "2027-03-15",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "status": "booked",
+      "seriesId": null
+    },
+    {
+      "id": 3,
+      "roomId": 2,
+      "roomName": "Phòng Trúc",
+      "owner": "Hà",
+      "title": "Phỏng vấn",
+      "date": "2027-03-15",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "status": "booked",
+      "seriesId": null
+    },
+    {
+      "id": 2,
+      "roomId": 3,
+      "roomName": "Phòng Mai",
+      "owner": "Nam",
+      "title": "Demo cho khách",
+      "date": "2027-03-16",
+      "startTime": "14:00",
+      "endTime": "15:30",
+      "status": "booked",
+      "seriesId": null
+    },
+    {
+      "id": 4,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Hà - Họp lặp thứ Hai",
+      "date": "2027-03-22",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "status": "booked",
+      "seriesId": "a0d0e357-17d9-43c4-b69e-fcc74385a85d"
+    },
+    {
+      "id": 5,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Hà - Họp lặp thứ Hai",
+      "date": "2027-03-29",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "status": "booked",
+      "seriesId": "a0d0e357-17d9-43c4-b69e-fcc74385a85d"
+    },
+    {
+      "id": 6,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Hà - Họp lặp thứ Hai",
+      "date": "2027-04-05",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "status": "booked",
+      "seriesId": "a0d0e357-17d9-43c4-b69e-fcc74385a85d"
+    }
+  ],
+  "finalBookings": [
+    {
+      "id": 1,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Họp nhóm tuần",
+      "date": "2027-03-15",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "status": "booked",
+      "seriesId": null
+    },
+    {
+      "id": 3,
+      "roomId": 2,
+      "roomName": "Phòng Trúc",
+      "owner": "Hà",
+      "title": "Phỏng vấn",
+      "date": "2027-03-15",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "status": "booked",
+      "seriesId": null
+    },
+    {
+      "id": 2,
+      "roomId": 3,
+      "roomName": "Phòng Mai",
+      "owner": "Nam",
+      "title": "Demo cho khách",
+      "date": "2027-03-16",
+      "startTime": "14:00",
+      "endTime": "15:30",
+      "status": "booked",
+      "seriesId": null
+    },
+    {
+      "id": 4,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Hà - Họp lặp thứ Hai",
+      "date": "2027-03-22",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "status": "booked",
+      "seriesId": "a0d0e357-17d9-43c4-b69e-fcc74385a85d"
+    },
+    {
+      "id": 5,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Hà - Họp lặp thứ Hai",
+      "date": "2027-03-29",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "status": "booked",
+      "seriesId": "a0d0e357-17d9-43c4-b69e-fcc74385a85d"
+    },
+    {
+      "id": 6,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Hà - Họp lặp thứ Hai",
+      "date": "2027-04-05",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "status": "booked",
+      "seriesId": "a0d0e357-17d9-43c4-b69e-fcc74385a85d"
+    }
+  ],
+  "checks": {
+    "noBrowserExceptions": true
+  }
+}

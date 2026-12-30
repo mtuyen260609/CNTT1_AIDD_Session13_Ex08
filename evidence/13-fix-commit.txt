@@ -1,0 +1,28 @@
+Recorded: 2026-12-30T13:37:34.674Z
+Working directory: D:\Downloads\homework-session-13-bank\ex08\app
+$ git -c safe.directory=D:/Downloads/homework-session-13-bank/ex08/app show --format=fuller e2d754c84b27bff12b3c867c97dbf17b13a36d23
+commit e2d754c84b27bff12b3c867c97dbf17b13a36d23
+Author:     Minh Tuyen <email_github_cua_ban@example.com>
+AuthorDate: Wed Dec 30 09:56:20 2026 +0700
+Commit:     Minh Tuyen <email_github_cua_ban@example.com>
+CommitDate: Wed Dec 30 09:56:20 2026 +0700
+
+    fix: check each candidateDate for recurring booking conflicts
+
+diff --git a/server/index.js b/server/index.js
+index aff6aa3..21453c7 100644
+--- a/server/index.js
++++ b/server/index.js
+@@ -153,7 +153,7 @@ createServer(async (request, response) => {
+     const conflictDates = [];
+     const availableDates = [];
+     for (const candidateDate of candidateDates) {
+-      if (clashStmt.get(roomId, date, endTime, startTime)) {
++      if (clashStmt.get(roomId, candidateDate, endTime, startTime)) {
+         conflictDates.push(candidateDate);
+       } else {
+         availableDates.push(candidateDate);
+
+
+Exit code: 0
+

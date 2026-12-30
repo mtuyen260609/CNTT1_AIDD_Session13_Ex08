@@ -1,0 +1,13 @@
+{
+  "repo": "D:\\Downloads\\homework-session-13-bank\\ex08\\app",
+  "temp": "C:\\Users\\Admin\\AppData\\Local\\Temp\\s13-ex08-rHjZIC",
+  "baseline": "51b24bd0a75ef5fd71e3492f7b60c34d77f2ba3d",
+  "testCommit": "aa18748e4406a8c9c3e2e5fccbc42ef128705b7e",
+  "fixCommit": "e2d754c84b27bff12b3c867c97dbf17b13a36d23",
+  "before": "C:\\Users\\Admin\\AppData\\Local\\Temp\\s13-ex08-rHjZIC\\before",
+  "agent": "C:\\Users\\Admin\\AppData\\Local\\Temp\\s13-ex08-rHjZIC\\agent",
+  "statePath": "C:\\Users\\Admin\\AppData\\Local\\Temp\\s13-ex08-rHjZIC\\state.json",
+  "chrome": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "recordedAt": "2026-12-30T13:32:35.511Z",
+  "note": "Original commits exported to isolated temporary directories; submitted application and existing database preserved. Frontend source is unchanged across the three original commits; the same built frontend is used in all browser scenarios."
+}

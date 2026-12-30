@@ -1,0 +1,15 @@
+Recorded: 2026-12-30T13:37:33.052Z
+Working directory: D:\Downloads\homework-session-13-bank\ex08\app
+$ C:\Program Files\nodejs\node.exe scripts/find-overlaps.js
+┌─────────┐
+│ (index) │
+├─────────┤
+└─────────┘
+0 overlapping pair(s)
+
+[stderr]
+(node:27564) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Exit code: 0
+

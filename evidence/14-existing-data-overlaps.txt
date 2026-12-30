@@ -1,0 +1,17 @@
+Recorded: 2026-12-30T20:35:04.170209+07:00
+Source database opened read-only: D:\Downloads\homework-session-13-bank\ex08\app\server\data.db
+SQLite backup snapshot: C:\Users\Admin\AppData\Local\Temp\s13-ex08-rHjZIC\existing-data-snapshot.db
+DB_PATH=C:\Users\Admin\AppData\Local\Temp\s13-ex08-rHjZIC\existing-data-snapshot.db
+$ node scripts/find-overlaps.js
+┌─────────┬─────────┬──────────┬────────┬──────────────┬───────────────┬───────────────┐
+│ (index) │ firstId │ secondId │ roomId │ date         │ firstSlot     │ secondSlot    │
+├─────────┼─────────┼──────────┼────────┼──────────────┼───────────────┼───────────────┤
+│ 0       │ 4       │ 6        │ 1      │ '2027-03-29' │ '09:00-10:00' │ '09:00-10:00' │
+└─────────┴─────────┴──────────┴────────┴──────────────┴───────────────┴───────────────┘
+1 overlapping pair(s)
+
+[stderr]
+(node:6828) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Exit code: 0

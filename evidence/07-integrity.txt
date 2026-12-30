@@ -1,0 +1,2 @@
+PASS: agent test and fix reproduce the submitted e2d754c source after CRLF/LF normalization.
+PASS: every file tracked by the original fix commit matches the delegated workspace.
